@@ -27,7 +27,7 @@ from pathlib import Path
 # ----------------------------------------------------------------------------
 def install_dependencies():
     """
-    Installs all packages required for the entire AutoTrinHTLCompr project,
+    Installs all packages required for the project,
     including scientific computing, auto-compilation, and parallelism.
     """
     print("--- [1/4] Installing Project Dependencies ---")
@@ -169,7 +169,7 @@ class Project:
 
         # Convert all Path objects to absolute strings for the JSON file
         config_data = {
-            "project_name": "AutoTrinHTLCompr",
+            "project_name": "INSERTPROJECTNANEHERE",
             "paths": {name: str(path) for name, path in self.paths.items()}
         }
 
@@ -194,7 +194,7 @@ if __name__ == '__main__':
         pass # Not in an IPython environment
 
     print("="*80)
-    print("🚀 INITIALIZING PROJECT: AutoTrinHTLCompr - OPERATION BEDROCK")
+    print("🚀 INITIALIZING PROJECT: INSERTPROJECTNAMEHERE- OPERATION BEDROCK")
     print("="*80)
 
     # Execute the setup pipeline
